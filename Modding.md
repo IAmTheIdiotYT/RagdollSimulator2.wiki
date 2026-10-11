@@ -1,4 +1,4 @@
-# Modding
+# Modding Idea
 
 To get started with Modding, you will need the following for which:
 
@@ -13,3 +13,6 @@ Gameplay Modding:
 Character Modding:
 - Blender 5.0 or later
 - Understanding of Mesh changing and Ragdoll adjustments
+
+# What is Modding?
+Modding is the process of modifying a application into doing something the main application, wouldn't. Mod is also a short term for "Modification".
