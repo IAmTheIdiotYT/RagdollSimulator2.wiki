@@ -45,3 +45,19 @@ Once the Skeletal Mesh is added, go to the right where Skeletal Mesh Asset is, a
 
 <img width="380" height="478" alt="image" src="https://github.com/user-attachments/assets/55fa6d34-1459-439e-be26-c4941ba35b0f" />
 
+Now to make sure the Mesh Ragdolls and doesn't no-clip itself into the Backrooms, scroll down and find "Collision". Set Collision Presets to Ragdoll.
+
+<img width="363" height="187" alt="image" src="https://github.com/user-attachments/assets/824b3d77-1b41-4135-bd41-90f0a2af30fb" />
+
+Now to make this Ragdoll first thing, scroll up to "Physics" then check "Simulate Physics". This utilizes your computer's processor to process the Ragdoll's physics.
+
+<img width="366" height="404" alt="image" src="https://github.com/user-attachments/assets/48f60370-1191-4c77-b4c6-a134c830a775" />
+
+Now we are ready to add the Actor into our world! Go back into the "ThirdPersonMap" tab, click on your content drawer, and then drag the actor into the space. Put it wherever you want!
+
+<img width="552" height="427" alt="image" src="https://github.com/user-attachments/assets/75699817-f57d-460b-999b-ed15f7a43a34" />
+
+Then just click the green triangle at the top and test! You will now see it Ragdoll! You have created an example Ragdoll.
+
+<img width="658" height="620" alt="image" src="https://github.com/user-attachments/assets/35ea44e4-0f4c-4955-847e-37b75b5cccc2" />
+
