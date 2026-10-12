@@ -14,6 +14,10 @@ Character Modding:
 - Blender 5.0 or later
 - Understanding of Mesh changing and Ragdoll adjustments
 
+Map Modding:
+- Understanding of Unreal's Terrain System
+- How to change the Game's UI to allow your map to replace another or be another.
+
 # What is Modding?
 Modding is the process of modifying a application into doing something the main application, wouldn't. Mod is also a short term for "Modification". Communities and People mod games to change gameplay elements, such as their speed, character, or others that wouldn't normally be possible.
 
