@@ -13,3 +13,7 @@ Joining a server is slightly complex. But it is like joining a Minecraft Server.
 The host then copy and pastes it to the people who are joining. The people then paste or put the address in the text box then click join.
 
 <img width="853" height="79" alt="image" src="https://github.com/user-attachments/assets/76affae2-fb26-46d2-92af-bff4a43c19f6" />
+
+
+Q: How do I make it a specific map that will be the server?
+A: Click on the Map you wish, then start Hosting.
