@@ -61,3 +61,15 @@ Then just click the green triangle at the top and test! You will now see it Ragd
 
 <img width="658" height="620" alt="image" src="https://github.com/user-attachments/assets/35ea44e4-0f4c-4955-847e-37b75b5cccc2" />
 
+Speed Changes:
+You go to Blueprints in the Gameplay Folder, then click on "BP_ThirdPersonCharacter"
+
+<img width="435" height="143" alt="image" src="https://github.com/user-attachments/assets/7b977b2a-e2ee-4fb6-b961-2532de9acdfc" />
+
+Once you're in, it probably looks like a massive spaghetti (I am very messy), or alot of wires everywhere. Do not worry, it is actually quite easy. Let's you want to adjust sprint speed, go to the "Sprinting" Block and change the 500 Max Walk Speed value to whatever you wish.
+
+<img width="243" height="146" alt="image" src="https://github.com/user-attachments/assets/866ed0fa-7d69-43e9-8562-4fcdc2e8609b" />
+
+You have to do the same in the "Multiplayer" block if you want it displayed to others in multiplayer.
+
+<img width="366" height="140" alt="image" src="https://github.com/user-attachments/assets/1f2d7e3a-258c-4f5d-8b2c-b55c50e152d9" />
