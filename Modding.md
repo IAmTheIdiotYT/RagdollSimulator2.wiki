@@ -2,7 +2,7 @@
 
 To get started with Modding, you will need the following for which:
 
-Core Modding:
+All Modding:
 - Unreal Editor 5.5.4
 - Basic Understanding on how Unreal Editor works
 
@@ -60,6 +60,8 @@ Now we are ready to add the Actor into our world! Go back into the "ThirdPersonM
 Then just click the green triangle at the top and test! You will now see it Ragdoll! You have created an example Ragdoll.
 
 <img width="658" height="620" alt="image" src="https://github.com/user-attachments/assets/35ea44e4-0f4c-4955-847e-37b75b5cccc2" />
+
+
 
 Speed Changes:
 You go to Blueprints in the Gameplay Folder, then click on "BP_ThirdPersonCharacter"
